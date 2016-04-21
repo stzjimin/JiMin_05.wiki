@@ -40,3 +40,9 @@ ane를 사용해서 새로운 Activity를 시작하고싶다면 *-app.xml에서
     </android>
 ```
 처럼 해줄것!!
+```
+<activity 
+android:name="com.dialog.ImagePickerActivity"
+android:configChanges="orientation|keyboard|keyboardHidden|screenSize|screenLayout|fontScale"/>
+```
+이부분처럼 Activity가 추가가되어 있지 않다면 Intent를 생성할때 해당 Activity를 찾을 수가 없는것같음!!
